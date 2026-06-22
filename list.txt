@@ -1,4 +1,7 @@
-https://app.shhhvpn.ru
-https://app.shhhvps.ru
-https://cdn.shhhvps.ru
-https://app-cdn.shhhvpn.ru
+api=https://app.shhhvpn.ru
+api=https://app.shhhvps.ru
+api=https://cdn.shhhvps.ru
+api=https://app-cdn.shhhvpn.ru
+
+ru.shhh.pro=
+pc.shhh.pro=
