@@ -4,4 +4,4 @@ api=https://cdn.shhhvps.ru
 api=https://app-cdn.shhhvpn.ru
 
 ru.shhh.pro=
-pc.shhh.pro=57.129.67.37
+pc.shhh.pro=72.56.252.120
